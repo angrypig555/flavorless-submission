@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>no cascading stylesheets</title>
+    
+</head>
+    <body>
+        <h1>nocssmedia</h1>
+        <marquee scrollamount="100" direction="down">the only social media where your posts get sent to /dev/null</marquee>
+        <marquee scrollamount="1000">we play mp5 videos, works 25.3463145% time     fun fact: the mayonnaise is an instrument    nocssmedia is not responsible for any eye damage ay yo stopped</marquee>
+        <marquee direction="right">HIGHLIGHTED POST: foo - marquees are cool</marquee>
+        <hr>
+        <div id="todel">
+            <h3>currently logged in as: <i>foobar</i></h3>
+            <h2>post:</h2>
+            <form>
+                <input type="text" id="posttext" name="posttext">
+            </form>
+            <br>
+            <button onclick="post()">post</button>
+            <h2>latest posts:</h2>
+            <div id="toadd">
+
+            </div>
+            <h3>april 15th 2026 - orpheus</h3>
+            <p>dino nuggets are dino cruelty</p>
+            <button onclick="sd()">like post</button>
+            <hr>
+            <h3>april 15 2026 - orpheus's evil twin</h3>
+            <p>new dino nugget factory opening! #dinonuggets</p>
+            <button onclick="sd()">like post</button>
+            <hr>
+        </div>
+        <script>
+            window.alert("epilepsy warning, flashing text");
+
+            function post() {
+                var myel = document.getElementById("posttext");
+                var posttext = myel.value;
+                document.getElementById("toadd").insertAdjacentHTML("afterbegin",
+                    `<h3>april 15th 2026 - foobar</h3>
+                    <p>`+ posttext + `</p>
+                    <button onclick="sd()">like post</button><hr>`);
+
+            }
+            function sd() {
+                document.getElementById("todel").innerHTML = '<marquee><tt>uh oh, something went wrong, we also deleted all your posts</tt><br><marquee direction="down" width="500" height="500" behavior="alternate" class="outlined"><marquee behavior="alternate">uh oh, something went wrong, we also deleted all your posts</marquee></marquee>'
+            }
+        </script>
+    </body>
+    <footer>
+        <p>nocss media - we are not responsible for eye damage</p>
+        <button onclick="alert('data, yes data uhhh')">data policy</button>
+    </footer>
+</html>
